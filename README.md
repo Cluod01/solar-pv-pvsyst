@@ -94,4 +94,3 @@ Yatay Kuzey-Güney eksenli (`±60°`) güneş izleme sistemine sahip 1.1 MWp şe
 
 - **PVsyst sürümü:** Tüm proje, saha ve meteoroloji dosyaları **PVsyst V8.1.2** ile oluşturulmuştur. PDF raporları PVsyst değerlendirme (evaluation/trial) modunda dışa aktarılmıştır.
 - **Anonimleştirilmiş dosyaları yeniden çalıştırma:** Gizlilik amacıyla `.PRJ`, `.VC0`, `.SIT` ve `.MET` dosyalarındaki `Latitude`, `Longitude` ve `Altitude` alanları `[REDACTED]` olarak değiştirilmiştir. PVsyst içinde simülasyonu yeniden çalıştırmak isterseniz saha tanımını (Geographical Site) kendi konumunuza göre yeniden atamanız yeterlidir.
-- **İlgili depo:** Güç elektroniği devre simülasyonları (doğrultucular, DC-DC dönüştürücüler, invertörler, `dq`/`PQ` kontrol ve PLL) için [power-electronics-psim](https://github.com/Cluod01/power-electronics-psim) deposuna göz atabilirsiniz.
