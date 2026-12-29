@@ -1,0 +1,10 @@
+# PVsyst user favorites, temporary and backup files
+*.Fav
+*.tmp
+*.bak
+*.log
+UserRecycleBin/
+
+# OS metadata
+.DS_Store
+Thumbs.db
