@@ -1,3 +1,9 @@
+<div align="center">
+
+<b>🇹🇷 Türkçe</b> | <a href="./README.en.md">🇬🇧 English</a>
+
+</div>
+
 # Solar PV PVsyst Simulations
 
 **PVsyst 8.1.2** ortamında hazırlanmış, şebeke bağlantılı (grid-connected) iki adet MW ölçekli güneş enerjisi santrali (GES) simülasyonu, performans raporu, finansal analiz ve tekno-ekonomik değerlendirme çalışması.
@@ -25,7 +31,8 @@ solar-pv-pvsyst/
 │       ├── 02-tracker-1.1mw-pvsyst-report.pdf
 │       └── 02-tracker-1.1mw-techno-economic-report.pdf
 ├── .gitignore
-└── README.md
+├── README.md
+└── README.en.md
 ```
 
 ## Proje Karşılaştırma Özeti
